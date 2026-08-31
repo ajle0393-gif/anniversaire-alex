@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ALEX.exe — Mise à jour anniversaire</title>
+<style>
+:root{
+  --bg:#0b0d10;--panel:#12161b;--card:#191f26;--text:#f7f7f7;--muted:#aeb7c2;
+  --border:#2d3742;--accent:#7cf29a;--accent2:#ffe066;--danger:#ff7b7b;--blue:#6db7ff;
+}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#090b0e,#111720);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+.wrap{width:min(100%,620px);margin:0 auto;padding:14px}
+.screen{display:none;min-height:calc(100dvh - 28px);padding:22px;border:1px solid var(--border);border-radius:24px;background:rgba(18,22,27,.96);overflow:hidden;position:relative}
+.screen.active{display:block}
+.terminal{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.hero{font-size:42px;line-height:1;margin:8px 0 14px}
+.big{font-size:30px;font-weight:800;line-height:1.1}
+.sub{color:var(--muted);font-size:14px}
+.btn{width:100%;min-height:50px;border-radius:14px;padding:13px 14px;font-weight:800;border:1px solid var(--border);background:var(--card);color:var(--text);margin-top:10px;text-align:left;font-size:16px}
+.btn.primary{background:#15321f;border-color:#2f8250}
+.btn:disabled{opacity:.65}
+.meter{height:14px;border-radius:999px;background:#0d1116;overflow:hidden;border:1px solid var(--border)}
+.fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--blue));width:0;transition:width .9s ease}
+.stat{margin:14px 0}
+.row{display:flex;justify-content:space-between;gap:12px;margin-bottom:6px;font-size:14px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:7px 10px;border-radius:999px;background:var(--card);border:1px solid var(--border);font-size:13px}
+.error{padding:14px;border-radius:14px;border:1px dashed var(--danger);background:#241617;margin:14px 0;font-weight:800}
+.loader{height:8px;background:#0d1116;border-radius:999px;overflow:hidden;margin-top:16px}
+.loader>div{height:100%;width:0;background:linear-gradient(90deg,var(--accent2),var(--accent));transition:width 1.2s ease}
+.shake{animation:shake .35s linear 2}
+.confetti{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.piece{position:absolute;top:-20px;font-size:20px;animation:fall 2.8s linear forwards}
+.bubble{background:var(--card);border:1px solid var(--border);padding:10px 12px;border-radius:14px;margin:10px 0;text-align:left}
+.level{font-size:54px;font-weight:900;letter-spacing:-2px}
+.smallcaps{font-size:12px;text-transform:uppercase;letter-spacing:.16em;color:var(--muted)}
+.installLine{margin-top:14px;min-height:64px;font-size:15px;line-height:1.45}
+.center{text-align:center}
+.status{text-align:center;font-size:12px;color:var(--muted);padding:8px 0 0}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+@keyframes fall{to{transform:translateY(740px) rotate(720deg);opacity:.95}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap" id="alexBirthdayV3">
+
+<section class="screen active" data-screen="0">
+  <div class="smallcaps">Système anniversaire sécurisé</div>
+  <div class="hero">🧠⚠️</div>
+  <div class="big">Analyse de ALEX.exe</div>
+  <p class="sub">Veuillez ne pas fermer cette fenêtre. Le sujet est instable.</p>
+  <div class="terminal" style="margin-top:24px;font-size:14px;line-height:1.9">
+    <div>› Recherche d’un comportement adulte…</div>
+    <div>› Vérification du stock d’autocollants…</div>
+    <div>› Analyse du nombre de groupes créés…</div>
+    <div>› Contrôle du stock de Monster…</div>
+    <div>› Vérification des lives TikTok DTA…</div>
+  </div>
+  <button class="btn primary" data-next="1" type="button">Lancer l’analyse d’Alex →</button>
+</section>
+
+<section class="screen" data-screen="1">
+  <div class="smallcaps">Résultat du diagnostic</div>
+  <div class="hero">🧪</div>
+  <div class="stat"><div class="row"><span>Maturité</span><strong>12 %</strong></div><div class="meter"><div class="fill" data-width="12"></div></div></div>
+  <div class="stat"><div class="row"><span>Conneries</span><strong>98 %</strong></div><div class="meter"><div class="fill" data-width="98"></div></div></div>
+  <div class="stat"><div class="row"><span>Support DTA</span><strong>100 %</strong></div><div class="meter"><div class="fill" data-width="100"></div></div></div>
+  <div class="stat"><div class="row"><span>Autocollants inutiles</span><strong>427 %</strong></div><div class="meter"><div class="fill" data-width="100"></div></div></div>
+  <div class="stat"><div class="row"><span>Besoin de Monster</span><strong>CRITIQUE</strong></div><div class="meter"><div class="fill" data-width="100"></div></div></div>
+  <div class="stat"><div class="row"><span>Groupes de discussion créés</span><strong>∞</strong></div><div class="meter"><div class="fill" data-width="100"></div></div></div>
+  <div class="error terminal">ERREUR 507 : le serveur refuse désormais tout nouveau groupe créé par Alex.</div>
+  <div class="badges">
+    <span class="badge">🥤 Monster requis</span><span class="badge">🎥 Live TikTok prêt</span>
+    <span class="badge">🏷️ Sticker compulsif</span><span class="badge">🧰 Couteau suisse DTA</span>
+  </div>
+  <button class="btn primary" data-next="2" type="button">Installer la mise à jour anniversaire</button>
+</section>
+
+<section class="screen" data-screen="2">
+  <div class="hero">🔄</div>
+  <div class="big">Installation de la maturité…</div>
+  <p class="sub">Version : inconnue. Âge détecté : <strong>ERREUR SYSTÈME</strong>.</p>
+  <div class="loader"><div id="progress"></div></div>
+  <div id="installText" class="terminal installLine">Initialisation…</div>
+  <div id="installFail" style="display:none;margin-top:24px">
+    <div class="error">❌ ÉCHEC CRITIQUE : Alex refuse toujours de devenir adulte.</div>
+    <button class="btn primary" data-next="3" type="button">Forcer quand même</button>
+  </div>
+</section>
+
+<section class="screen" data-screen="3">
+  <div class="smallcaps">Contrôle de sécurité</div>
+  <div class="hero">🕵️</div>
+  <div class="big">Question importante</div>
+  <p style="font-weight:800">Quelle est la véritable passion secrète d’Alex ?</p>
+  <button class="btn quiz" type="button">🏎️ Être dans l’univers du drift</button>
+  <button class="btn quiz" type="button">🧼 Nettoyer voitures et canapés à la vapeur</button>
+  <button class="btn quiz" type="button">🏷️ Coller des autocollants sur tout ce qui ne bouge pas</button>
+  <button class="btn quiz" type="button">💬 Créer un groupe WhatsApp pour chaque sous-sujet possible</button>
+  <div id="quizResult" class="error" style="display:none"></div>
+  <button id="quizNext" class="btn primary" style="display:none" data-next="4" type="button">Bon… continuer 😂</button>
+</section>
+
+<section class="screen" data-screen="4">
+  <div class="smallcaps">Mise à niveau réussie*</div>
+  <div class="level">LEVEL UP</div>
+  <p class="sub">*Le terme « réussie » est utilisé ici avec beaucoup de souplesse.</p>
+  <div class="bubble">📻 <strong>Compétence débloquée :</strong> gérer les talkies sans perdre la moitié de la team</div>
+  <div class="bubble">🎥 <strong>Bonus :</strong> lancer un live TikTok avant même qu’on ait fini de demander</div>
+  <div class="bubble">🧰 <strong>Fonction officielle :</strong> communication & logistique</div>
+  <div class="bubble">😈 <strong>Fonction réelle :</strong> tout ce qu’on peut lui demander à côté</div>
+  <div class="bubble">🥤 <strong>Ressource vitale :</strong> Monster. En dessous d’une canette, fonctionnement non garanti.</div>
+  <div class="bubble">🏷️ <strong>Pouvoir passif :</strong> détecter une surface sans autocollant à 200 mètres</div>
+  <div class="bubble">💬 <strong>Pouvoir spécial :</strong> créer 6 groupes pour organiser une sortie à 4 personnes</div>
+  <div class="bubble">🧒 <strong>Résistance :</strong> Adulte responsable −85 %</div>
+  <button class="btn primary" data-next="5" type="button">Voir le message final 🎁</button>
+</section>
+
+<section class="screen center" data-screen="5">
+  <div class="confetti" id="confetti"></div>
+  <div class="hero">🎂🥤🏷️🎉</div>
+  <div class="big">JOYEUX ANNIVERSAIRE ALEX !</div>
+  <p style="margin-top:20px;font-size:18px;font-weight:800">Toujours dispo pour les lives, les talkies, la logistique…</p>
+  <p>et manifestement pour créer des groupes dont personne n’avait besoin. 😂</p>
+  <div class="bubble">🥤 Ration anniversaire accordée : <strong>stock de Monster illimité pendant 24 h.</strong></div>
+  <div class="bubble">🏷️ Autorisation exceptionnelle : <strong>3 autocollants inutiles</strong> sans justification.</div>
+  <div class="bubble">💬 Et création autorisée de <strong>UN</strong> nouveau groupe WhatsApp.</div>
+  <div class="bubble">Bon… deux. Mais après on te vire encore d’une team. 😭</div>
+  <p style="margin-top:20px;font-weight:800">On t’aime bien quand même. ❤️😂</p>
+  <button class="btn primary" id="restart" type="button">🔁 Rejouer la connerie</button>
+</section>
+
+<div class="status" id="status"></div>
+</div>
+
+<script>
+(()=>{
+ const root=document.getElementById('alexBirthdayV3');
+ const screens=[...root.querySelectorAll('.screen')];
+ const status=root.querySelector('#status');
+ let timer=null;
+ function show(n){
+   screens.forEach((s,i)=>s.classList.toggle('active',i===n));
+   status.textContent=`Étape ${n+1} sur ${screens.length}`;
+   window.scrollTo({top:0,behavior:'smooth'});
+   if(n===1)setTimeout(()=>root.querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.width+'%'),100);
+   if(n===2)runInstall();
+   if(n===5)burst();
+ }
+ root.querySelectorAll('[data-next]').forEach(b=>b.addEventListener('click',()=>show(Number(b.dataset.next))));
+ function runInstall(){
+   if(timer)clearTimeout(timer);
+   const bar=root.querySelector('#progress'),txt=root.querySelector('#installText'),fail=root.querySelector('#installFail');
+   bar.style.width='0%';fail.style.display='none';txt.textContent='Initialisation…';
+   const steps=[
+    [8,'Installation d’un minimum de sérieux…',2600],
+    [18,'Vérification du stock de Monster…',2600],
+    [27,'ALERTE : stock de Monster jugé insuffisant. Ajout de 12 canettes…',3200],
+    [38,'Synchronisation du module communication DTA…',2700],
+    [49,'Mise à jour du système Live TikTok…',2700],
+    [60,'Recherche de surfaces encore dépourvues d’autocollants…',3200],
+    [70,'Suppression de 184 groupes WhatsApp inutiles…',3200],
+    [79,'ATTENTION : Alex vient de recréer 11 groupes pendant la suppression…',3600],
+    [87,'Tentative de limitation du stock d’autocollants…',3100],
+    [94,'Installation de la fonction « réfléchir avant de créer un groupe »…',3600],
+    [99,'Installation finale de la maturité…',3200]
+   ];
+   let i=0;
+   function step(){
+     if(i<steps.length){
+       const [pct,text,delay]=steps[i];
+       bar.style.width=pct+'%';txt.textContent=text;i++;
+       timer=setTimeout(step,delay);
+     } else {
+       timer=setTimeout(()=>{
+         txt.textContent='Erreur fatale : module maturité introuvable.';
+         root.querySelector('[data-screen="2"]').classList.add('shake');
+         fail.style.display='block';
+       },2500);
+     }
+   }
+   timer=setTimeout(step,1500);
+ }
+ root.querySelectorAll('.quiz').forEach(btn=>btn.addEventListener('click',()=>{
+   root.querySelectorAll('.quiz').forEach(b=>b.disabled=true);
+   const r=root.querySelector('#quizResult');
+   r.innerHTML='❌ Mauvaise réponse.<br><br>La bonne réponse était : <strong>créer un groupe WhatsApp pour absolument chaque détail de la vie.</strong><br><br>Oui, même si tu avais choisi cette réponse. Le système a été conçu par les gens de ton ancienne team.';
+   r.style.display='block';root.querySelector('#quizNext').style.display='block';
+ }));
+ function burst(){
+   const c=root.querySelector('#confetti');c.innerHTML='';
+   const icons=['🎉','🥤','🏷️','💬','🎂','✨','🧽','🎥'];
+   for(let i=0;i<40;i++){
+     const p=document.createElement('span');p.className='piece';p.textContent=icons[i%icons.length];
+     p.style.left=(Math.random()*96)+'%';p.style.animationDelay=(Math.random()*.8)+'s';p.style.fontSize=(15+Math.random()*12)+'px';c.appendChild(p);
+   }
+ }
+ root.querySelector('#restart').addEventListener('click',()=>{
+   if(timer)clearTimeout(timer);
+   root.querySelectorAll('.quiz').forEach(b=>b.disabled=false);
+   root.querySelector('#quizResult').style.display='none';root.querySelector('#quizNext').style.display='none';show(0);
+ });
+ show(0);
+})();
+</script>
+</body>
+</html>
